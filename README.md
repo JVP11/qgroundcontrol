@@ -1,3 +1,7 @@
+![ASTHRA — GROUND CONTROL](portfolio-media/jvp-header.svg)
+
+> QGroundControl-derived project; upstream attribution retained.
+
 # ASTHRA
 
 Ground control for humanitarian and industrial UAV operations.
